@@ -1,0 +1,6 @@
+{
+  "name": "Chuẩn Hóa Diễn Giải Hóa Đơn Excel",
+  "description": "Công cụ kế toán tự động nhóm dòng hóa đơn mua vào từ ảnh chụp hoặc bảng Excel và tạo câu diễn giải tối giản khớp 100% số dòng để dán trực tiếp vào Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
